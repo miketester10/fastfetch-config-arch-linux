@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="logo/fastfetch.png" width="120" alt="Fastfetch logo">
-</p>
-
 <h1 align="center">Fastfetch Config for Arch Linux</h1>
 
 <p align="center">
@@ -15,10 +11,6 @@
 
 - `config.jsonc` — Fastfetch configuration
 - `logo/` — logo used by the configuration
-
-## Preview
-
-![Logo used by Fastfetch](logo/logo.png)
 
 ## Usage
 
