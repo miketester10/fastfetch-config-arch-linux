@@ -48,3 +48,9 @@ Everything is in `config.jsonc`:
 - Change the logo by editing `logo.source` in `config.jsonc`.
 - Change the colours and the layout by editing the modules in `config.jsonc`.
 - Add or remove modules to show only the information you want.
+
+## Troubleshooting
+
+- If the logo is not visible, use a terminal that supports images and check `logo.source` in `config.jsonc`.
+- If the configuration is not loaded, check that the file is at `~/.config/fastfetch/config.jsonc`.
+- If the logo folder is missing, copy `logo/` to `~/.config/fastfetch/logo/`.
