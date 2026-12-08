@@ -103,3 +103,8 @@ If your terminal does not show the logo, check the Troubleshooting section above
 ## Changelog
 
 Changes to the configuration and to this README are tracked in the commit history of this repository. Each change is made through a pull request, so you can see what changed and when by browsing the commit history on `main`.
+
+## Credits
+
+- Thanks to the Fastfetch project for the system information tool this configuration is built on.
+- Thanks to the Arch Linux community for the documentation and the packages that make this setup possible.
