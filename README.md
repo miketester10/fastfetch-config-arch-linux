@@ -35,3 +35,10 @@ Everything is in `config.jsonc`:
 - `logo` — logo source, type, size and padding
 - `display` — separator and key width
 - `modules` — the system information shown by Fastfetch
+
+## What it shows
+
+- OS, kernel and packages (pacman, flatpak and appimage)
+- Display, window manager, desktop environment, terminal and shell
+- CPU, GPU and memory
+- OS age, uptime and colours
