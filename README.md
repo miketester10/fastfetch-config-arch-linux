@@ -15,3 +15,9 @@
 ## Usage
 
 Copy `config.jsonc` to your Fastfetch config directory, for example `~/.config/fastfetch/config.jsonc`, then run `fastfetch`.
+
+## Requirements
+
+- Arch Linux
+- Fastfetch installed
+- A terminal that supports images, for the kitty-icat logo
