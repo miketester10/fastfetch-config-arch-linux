@@ -72,3 +72,9 @@ Contributions are welcome:
 ## License
 
 This configuration is free to use and modify for personal use.
+
+## Updating
+
+- Pull the latest changes from this repository.
+- Copy the updated `config.jsonc` and `logo/` folder to `~/.config/fastfetch/` again.
+- Run `fastfetch` to check the new configuration.
