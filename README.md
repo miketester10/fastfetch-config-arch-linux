@@ -27,3 +27,11 @@ Copy `config.jsonc` to your Fastfetch config directory, for example `~/.config/f
 1. Clone this repository.
 2. Copy `config.jsonc` to `~/.config/fastfetch/`.
 3. Copy the `logo/` folder to `~/.config/fastfetch/logo/`.
+
+## Configuration
+
+Everything is in `config.jsonc`:
+
+- `logo` — logo source, type, size and padding
+- `display` — separator and key width
+- `modules` — the system information shown by Fastfetch
