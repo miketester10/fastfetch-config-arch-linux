@@ -84,3 +84,12 @@ This configuration is free to use and modify for personal use.
 Run `fastfetch` in your terminal. You should see the custom logo on the left and your system information on the right: OS and kernel, packages, display and desktop environment, CPU, GPU and memory, uptime and colours.
 
 To test a different configuration file without replacing yours, run `fastfetch --config /path/to/config.jsonc`.
+
+## Supported terminals
+
+The logo uses the kitty image protocol, so it is shown only in terminals that support images:
+
+- Supported: Kitty, WezTerm, and other terminals with kitty graphics protocol support.
+- Not supported: most plain terminals without image support — in those, Fastfetch shows the system information without the logo.
+
+If your terminal does not show the logo, check the Troubleshooting section above.
