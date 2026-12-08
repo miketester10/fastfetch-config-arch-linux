@@ -93,3 +93,9 @@ The logo uses the kitty image protocol, so it is shown only in terminals that su
 - Not supported: most plain terminals without image support — in those, Fastfetch shows the system information without the logo.
 
 If your terminal does not show the logo, check the Troubleshooting section above.
+
+## Known limitations
+
+- The package count is designed for Arch Linux (pacman, flatpak and appimage); on other distributions it may be incomplete or inaccurate.
+- The logo requires a terminal that supports images; otherwise only the text information is shown.
+- The layout is tuned for a standard terminal size; in very narrow terminals some lines may wrap.
