@@ -99,3 +99,7 @@ If your terminal does not show the logo, check the Troubleshooting section above
 - The package count is designed for Arch Linux (pacman, flatpak and appimage); on other distributions it may be incomplete or inaccurate.
 - The logo requires a terminal that supports images; otherwise only the text information is shown.
 - The layout is tuned for a standard terminal size; in very narrow terminals some lines may wrap.
+
+## Changelog
+
+Changes to the configuration and to this README are tracked in the commit history of this repository. Each change is made through a pull request, so you can see what changed and when by browsing the commit history on `main`.
