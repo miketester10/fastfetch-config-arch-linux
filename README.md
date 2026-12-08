@@ -54,3 +54,9 @@ Everything is in `config.jsonc`:
 - If the logo is not visible, use a terminal that supports images and check `logo.source` in `config.jsonc`.
 - If the configuration is not loaded, check that the file is at `~/.config/fastfetch/config.jsonc`.
 - If the logo folder is missing, copy `logo/` to `~/.config/fastfetch/logo/`.
+
+## FAQ
+
+- Where does the config file go? To `~/.config/fastfetch/config.jsonc`.
+- Do I need to restart the terminal after copying the config? No, just run `fastfetch` again.
+- Can I use this config on another distribution? It is made for Arch Linux, so package counts and paths may differ elsewhere.
