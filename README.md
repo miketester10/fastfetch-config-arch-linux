@@ -68,3 +68,7 @@ Contributions are welcome:
 1. Fork this repository.
 2. Create a branch for your change.
 3. Open a pull request describing the change.
+
+## License
+
+This configuration is free to use and modify for personal use.
