@@ -21,3 +21,9 @@ Copy `config.jsonc` to your Fastfetch config directory, for example `~/.config/f
 - Arch Linux
 - Fastfetch installed
 - A terminal that supports images, for the kitty-icat logo
+
+## Installation
+
+1. Clone this repository.
+2. Copy `config.jsonc` to `~/.config/fastfetch/`.
+3. Copy the `logo/` folder to `~/.config/fastfetch/logo/`.
