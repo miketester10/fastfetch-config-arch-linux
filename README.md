@@ -60,3 +60,11 @@ Everything is in `config.jsonc`:
 - Where does the config file go? To `~/.config/fastfetch/config.jsonc`.
 - Do I need to restart the terminal after copying the config? No, just run `fastfetch` again.
 - Can I use this config on another distribution? It is made for Arch Linux, so package counts and paths may differ elsewhere.
+
+## Contributing
+
+Contributions are welcome:
+
+1. Fork this repository.
+2. Create a branch for your change.
+3. Open a pull request describing the change.
