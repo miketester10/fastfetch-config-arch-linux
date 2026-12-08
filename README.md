@@ -78,3 +78,9 @@ This configuration is free to use and modify for personal use.
 - Pull the latest changes from this repository.
 - Copy the updated `config.jsonc` and `logo/` folder to `~/.config/fastfetch/` again.
 - Run `fastfetch` to check the new configuration.
+
+## Examples
+
+Run `fastfetch` in your terminal. You should see the custom logo on the left and your system information on the right: OS and kernel, packages, display and desktop environment, CPU, GPU and memory, uptime and colours.
+
+To test a different configuration file without replacing yours, run `fastfetch --config /path/to/config.jsonc`.
