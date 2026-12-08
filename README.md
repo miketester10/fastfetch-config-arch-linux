@@ -42,3 +42,9 @@ Everything is in `config.jsonc`:
 - Display, window manager, desktop environment, terminal and shell
 - CPU, GPU and memory
 - OS age, uptime and colours
+
+## Customization
+
+- Change the logo by editing `logo.source` in `config.jsonc`.
+- Change the colours and the layout by editing the modules in `config.jsonc`.
+- Add or remove modules to show only the information you want.
